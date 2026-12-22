@@ -1,0 +1,16 @@
+[package]
+name = "genact-colcon"
+description = "A colcon module for genact: pretend to build a ROS 2 workspace"
+version = "0.1.0"
+repository = "https://github.com/riccardo-enr/genact-colcon"
+license = "MIT"
+readme = "README.md"
+edition = "2024"
+
+[dependencies]
+genact = { git = "https://github.com/svenstaro/genact" }
+async-trait = "0.1"
+clap = { version = "4", features = ["derive"] }
+rand = "0.10"
+terminal_size = "0.4"
+tokio = { version = "1", features = ["rt", "macros", "time"] }
